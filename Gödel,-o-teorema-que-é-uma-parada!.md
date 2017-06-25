@@ -26,10 +26,10 @@ Então, como teste final, o X é substituído pelos três comandos do sistema l�
 
 | No teclado | Na tela (Comando)|(Processamento)|
 | --- | --- | --- |
-|IX (imprima X) |(5) IX | X|
-|NIX (não imprima X) |(6) NIX | - |
-|RIX (repita imprima X) |(7) RIX | XX |
-|NRIX (não repita imprima X) |(8) NRIX | - |
+|INRI (imprima NRI) |(5) INRI | NRI|
+|NINRI (não imprima NRI) |(6) NINRI | - |
+|RINRI (repita imprima NRI) |(7) RINRI | Opa! |
+|NRINRI (não repita imprima NRI) |(8) ??? | ??? |
 
 
 Opa! O comando (7) RINRI não pode ser demonstrado, pois se está mandando fazer o que não pode ser feito: repita imprima não repita imprima. Isso é uma variação do paradoxo do cretense, conhecido desde os gregos.
