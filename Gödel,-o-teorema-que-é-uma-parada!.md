@@ -12,6 +12,7 @@ A palestra de Gödel foi um espanto. Ele não tinha resolvido a questão dos par
 
 Para torná-lo tão simples, Raymond Smullyan usou um truque de ficção científica: uma máquina de 1936 para explicar o teorema de 1931. Imagina-se  um computador composto de teclado, onde se pode escrever qualquer coisa, um processador capaz de processar o que vem do teclado desde que consistente, e uma tela dividida em duas partes: de um lado, o que foi digitado; do outro, o resultado do processamento. Enfim, um sistema de informação absolutamente banal.
 É criado, então, um sistema lógico, uma linguagem, com apenas três comandos: I (de imprima), N (de não) e R (de repita), que será colocado à prova. E o X, que será utilizado como dado inicial do teste.
+
  
 No teclado	                          Na tela	
 	Comando 	Processamento 
