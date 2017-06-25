@@ -1,4 +1,3 @@
-### Gödel, o teorema que é uma parada!
 
 **Luís Carlos Silva Eiras**
 
