@@ -13,42 +13,23 @@ A palestra de Gödel foi um espanto. Ele não tinha resolvido a questão dos par
 Para torná-lo tão simples, Raymond Smullyan usou um truque de ficção científica: uma máquina de 1936 para explicar o teorema de 1931. Imagina-se  um computador composto de teclado, onde se pode escrever qualquer coisa, um processador capaz de processar o que vem do teclado desde que consistente, e uma tela dividida em duas partes: de um lado, o que foi digitado; do outro, o resultado do processamento. Enfim, um sistema de informação absolutamente banal.
 É criado, então, um sistema lógico, uma linguagem, com apenas três comandos: I (de imprima), N (de não) e R (de repita), que será colocado à prova. E o X, que será utilizado como dado inicial do teste.
 
-{| class="wikitable"
-!colspan="6"|Shopping List
-|-
-|rowspan="2"|Bread & Butter
-|Pie
-|Buns
-|Danish
-|colspan="2"|Croissant
-|-
-|Cheese
-|colspan="2"|Ice cream
-|Butter
-|Yogurt
-|}
-
- 
-No teclado	                          Na tela	
-	Comando 	Processamento 
-IX (imprima X) 	1     IX	X
-NIX (não imprima X)	2     NIX	-
-RIX (repita imprima X) 	3     RIX	XX
-NRIX (não repita imprima X) 	4     NRIX	-
-
-
+| No teclado | Na tela (Comando)|(Processamento)|
+| --- | --- | --- |
+|IX (imprima X) |(1) IX | X|
+|NIX (não imprima X) |(2) NIX | - |
+|RIX (repita imprima X) |(3) RIX | XX |
+|NRIX (não repita imprima X) |(4) NRIX | - |
 
 Nessas linhas (2) e (4), o computador poderá imprimir qualquer coisa, desde que não seja X e XX, respectivamente. E, em seguida, continuando o teste, cada X pode ser substituído por outros dados, como casa, Gödel, artigo, GitHub. Tudo funciona às mil maravilhas e não poderia ser diferente em algo tão simples. 
 
 Então, como teste final, o X é substituído pelos três comandos do sistema lógico, o NRI (não repita imprima):
-No teclado	                     Na tela	
-	Comando 	Processamento 
-INRI (imprima NRI) 	5     INRI	NRI
-NINRI (não imprima NRI)	6     NINRI 	-
-RINRI (repita imprima NRI) 	7     RINRI	Opa!
-NRINRI (não repita imprima NRI) 	8     ???	???
 
-
+| No teclado | Na tela (Comando)|(Processamento)|
+| --- | --- | --- |
+|IX (imprima X) |(5) IX | X|
+|NIX (não imprima X) |(6) NIX | - |
+|RIX (repita imprima X) |(7) RIX | XX |
+|NRIX (não repita imprima X) |(8) NRIX | - |
 
 
 Opa! O comando (7) RINRI não pode ser demonstrado, pois se está mandando fazer o que não pode ser feito: repita imprima não repita imprima. Isso é uma variação do paradoxo do cretense, conhecido desde os gregos.
