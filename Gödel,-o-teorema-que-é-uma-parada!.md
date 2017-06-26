@@ -12,7 +12,12 @@ Em 1930, Gödel fez uma palestra em Viena. Esperava-se que ele tivesse resolvido
 
 A palestra de Gödel foi um espanto. Ele não tinha resolvido a questão dos paradoxos, pelo contrário, demonstrou que a coisa era muito pior. No ano seguinte, publicou _Sobre as Proposições Indecidíveis dos **Principia Mathematica**  e Sistemas Correlatos_, onde está o teorema.
 
-Para torná-lo tão simples, Raymond Smullyan usou um truque de ficção científica: uma máquina de 1936 para explicar o teorema de 1931. Imagina-se  um computador composto de teclado, onde se pode escrever qualquer coisa, um processador capaz de processar o que vem do teclado desde que consistente, e uma tela dividida em duas partes: de um lado, o que foi digitado; do outro, o resultado do processamento. Enfim, um sistema de informação absolutamente banal.
+Para torná-lo tão simples, Raymond Smullyan usou um truque de ficção científica: uma máquina de 1936 para explicar o teorema de 1931. Imagina-se  um computador composto de 
+
+* um teclado, onde se pode escrever qualquer coisa, 
+* um processador capaz de processar o que vem do teclado desde que consistente, e 
+* uma tela dividida em duas partes: de um lado, o que foi digitado; do outro, o resultado do processamento. Enfim, um sistema de informação absolutamente comum.
+
 É criado, então, um sistema lógico, uma linguagem, com apenas três comandos: I (de _imprima_), N (de _não_) e R (de _repita_), que será colocado à prova. E o _X_, que será utilizado como dado inicial do teste.
 
 | No teclado | Na tela (Comando)|(Processamento)|
