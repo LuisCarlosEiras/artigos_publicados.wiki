@@ -11,10 +11,11 @@ Com este mapa prévio foi possível sair a campo para documentar os aluga-se. Fo
 Em seguida, as fotos foram transferidas para o Picasa, onde foram eliminadas as redundâncias,  e daí para o  Google + Photos [2]:
 
 
-https://1.bp.blogspot.com/-mB-5U2GgdCs/Vi5xsRdlEtI/AAAAAAAAFWE/JhUOkQIFAYU/s1600/Fig.%2B2.jpg
+![](https://1.bp.blogspot.com/-mB-5U2GgdCs/Vi5xsRdlEtI/AAAAAAAAFWE/JhUOkQIFAYU/s1600/Fig.%2B2.jpg)
+
 Por fim, as fotos foram para o Google Maps, onde ganharam no mapa da Savasi o pingo vermelho invertido, que são as coordenadas do GPS [3]:
 
-https://3.bp.blogspot.com/-IL9Zm5HcedU/Vi5xxmMJBCI/AAAAAAAAFWM/S7pF_ePGvKQ/s1600/Fig.%2B3.jpg
+![](https://3.bp.blogspot.com/-IL9Zm5HcedU/Vi5xxmMJBCI/AAAAAAAAFWM/S7pF_ePGvKQ/s1600/Fig.%2B3.jpg)
 
 
 Notas: 
