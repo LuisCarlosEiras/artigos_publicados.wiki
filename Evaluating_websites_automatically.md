@@ -173,3 +173,5 @@ http://searchenginewatch.com/sereport/article.php/2165061, where the author Dann
 [18] Accessed on: October 10, 2005.
 
 [19] For an introduction about this subject, see RAMOS, C. S. Cartography Visualization and Multimedia Cartography. São Paulo: Editora UNESP, 2003. 178 p.
+
+http://evaluatingwebsitesautomatically.blogspot.com.br/
