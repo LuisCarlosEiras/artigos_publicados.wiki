@@ -30,7 +30,7 @@ It measures how often the site is cited by other sites indexed by search engines
 
 [5] **Site frequency in other sites indexed by search engines.** To measure how many times the site is cited by other sites (number of incoming links), you can use the program LPC, Link Popularity Check, available for download at http://www.axandra.com/arelis/download.htm [10]. Once the software is installed, type the site DNS number and the software will display how many times the site appears on search engines like AltaVista, Alltheweb, HotBot, Google, etc which gives you a measure of how popular the site is on the Internet. To make popularity comparisons, you can also type the addresses of other similar or well-known sites.
 
-
+![](http://photos1.blogger.com/blogger/6917/4079/320/imagem1.0.jpg)
 
 Table 1: Example of site indexing on search engines
 Source: Link Popularity Check, 1/10/05.
@@ -43,6 +43,8 @@ This category analyzes user behavior on the web site.
 - Number of times the web site was accessed (total number of IP addresses that accessed the site);
 - Number of pages viewed (total number of URLs [13] visited by IP);
 - Number of hits (total number of actions taken by users such as pages viewed, clicks, downloads, searches, e-mail usage, etc).
+
+![](http://photos1.blogger.com/blogger/6917/4079/320/imagem2.jpg)
 
 
 Table 2 – 2004 Access statistics - Detran-MG web site - Department of Motor
@@ -78,6 +80,10 @@ The software should solve the following limitations in the proposed methodology:
 Besides the main DNS, the program should be able to identify all possible IP and DNS numbers of the web site, specially those related to sub-domains or those that group pages and resources stored on different servers.
 
 In the methodology outlined in this article, the software Astra SiteManager provides a map with the connections among the URLs available on the web site. Since these connections are displayed visually, it is necessary to create an automated analysis of these visuals in order to easily identify which information is buried too far away from the home page and the navigation bar. By doing so, it will be possible to recommend changes to improve usability.
+
+![](http://photos1.blogger.com/blogger/6917/4079/320/imagem3.jpg)
+
+![](http://photos1.blogger.com/blogger/6917/4079/320/imagem4.jpg)
 
 
 Figures 1 and 2 – Maps of Agridata (http://www.agridata.mg.gov.br/) and Palácio das Artes (http://www.palaciodasartes.com.br/), on 1/12/05 and 1/20/05 respectively. SOURCE: Astra SiteManager.
