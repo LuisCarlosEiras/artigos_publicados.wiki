@@ -118,6 +118,8 @@ The system should be able to measure cause and effect relationships between site
 
 The program should also be constantly updated as the number and needs of users increase, new equipment is connected to the Internet, new resources and applications are added to the web sites and more systems and information can be accessed through the web, which will require the creation of new indicators of relevance. 
 
+![](http://photos1.blogger.com/blogger/6917/4079/320/imagem5.0.jpg)
+
 Figure 3 – Example of web site relevance represented by a seal. (Node Number, Number of communication lines system icon, special icon, system type, system complexity).
 SOURCE: BLANKENSHIP, L. Mapping the Net. Cyberpunk. São Paulo: Devir. 1993. pág. 82.
 
