@@ -32,8 +32,7 @@ It measures how often the site is cited by other sites indexed by search engines
 
 ![](http://photos1.blogger.com/blogger/6917/4079/320/imagem1.0.jpg)
 
-Table 1: Example of site indexing on search engines
-Source: Link Popularity Check, 1/10/05.
+_Table 1: Example of site indexing on search engines._ Source: Link Popularity Check, 1/10/05.
 
 **Usage**
 
@@ -47,9 +46,7 @@ This category analyzes user behavior on the web site.
 ![](http://photos1.blogger.com/blogger/6917/4079/320/imagem2.jpg)
 
 
-Table 2 – 2004 Access statistics - Detran-MG web site - Department of Motor
-Vehicles of Minas Gerais State - www.detrannet.mg.gov.br .
-Source: WebTrends, Prodemge.
+_Table 2 – 2004 Access statistics - Detran-MG web site - Department of Motor Vehicles of Minas Gerais State - www.detrannet.mg.gov.br_. Source: WebTrends, Prodemge.
 
 **User Support**
 
@@ -86,7 +83,7 @@ In the methodology outlined in this article, the software Astra SiteManager prov
 ![](http://photos1.blogger.com/blogger/6917/4079/320/imagem4.jpg)
 
 
-Figures 1 and 2 – Maps of Agridata (http://www.agridata.mg.gov.br/) and Palácio das Artes (http://www.palaciodasartes.com.br/), on 1/12/05 and 1/20/05 respectively. SOURCE: Astra SiteManager.
+_Figures 1 and 2 – Maps of Agridata (http://www.agridata.mg.gov.br/) and Palácio das Artes (http://www.palaciodasartes.com.br/), on 1/12/05 and 1/20/05 respectively._ SOURCE: Astra SiteManager.
 
 The site history should be analyzed as far as changes in the “look and feel” and services offered (daily journalism, online services, etc.) and how these changes impact the access statistics.
 
@@ -120,8 +117,7 @@ The program should also be constantly updated as the number and needs of users i
 
 ![](http://photos1.blogger.com/blogger/6917/4079/320/imagem5.0.jpg)
 
-Figure 3 – Example of web site relevance represented by a seal. (Node Number, Number of communication lines system icon, special icon, system type, system complexity).
-SOURCE: BLANKENSHIP, L. Mapping the Net. Cyberpunk. São Paulo: Devir. 1993. pág. 82.
+_Figure 3 – Example of web site relevance represented by a seal. (Node Number, Number of communication lines system icon, special icon, system type, system complexity)._ SOURCE: BLANKENSHIP, L. Mapping the Net. Cyberpunk. São Paulo: Devir. 1993. pág. 82.
 
 **A new paradigm to evaluate web sites**
 
