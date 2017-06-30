@@ -1,5 +1,5 @@
 A [Wikipédia de Cambuí ](http://www.cambui.wiki.br/index.php/P%C3%A1gina_principal)
-foi lançada no dia 15 de outubro de 2015. Até 30 de junho de 2017 tinha sido acessada  xxxx vezes por xxxx pessoas, que viram xxxx páginas, segundo o o Google Analytics:
+foi lançada no dia 15 de outubro de 2015. Até 30 de junho de 2017 tinha sido acessada  xxxx vezes por xxxx pessoas, que viram xxxx páginas, segundo o **Google Analytics**:
 
 
 
