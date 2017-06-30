@@ -1,6 +1,21 @@
 A [Wikipédia de Cambuí ](http://www.cambui.wiki.br/index.php/P%C3%A1gina_principal)
-foi lançada no dia 15 de outubro de 2015. Até 30 de junho de 2017 tinha sido acessada por xxxx pessoas que a viram xxxx vezes e xxxx páginas, segundo o o Google Analytics, desta enciclopédia virtual dedicada à cultura e à história de nossa cidade! Mas nossa alegria não se restringe ao número de acessos: estende-se também ao crescimento da Wikipédia tanto na quantidade como na qualidade dos dados e informações que ela vem oferecendo ao público em geral, não só de Cambuí, mas disperso por todo o país e pelo mundo afora.
-Já são 7 livros, 15 perfis, 17 artigos e reportagens, 414 apelidos em 302 páginas com endereço. O sucesso desta empreitada se atesta por meio do acompanhamento de número de acessos, sistematicamente realizado por Luís Carlos Silva Eiras, idealizador e mantenedor deste serviço à comunidade. E que presta seu trabalho generosamente na qualidade de membro da Academia Cambuiense de Letras, Artes e Ciências (ACLAC), que encampou para si esta missão como parte de seu objetivo maior de dar uma efetiva contribuição cultural para a comunidade local. Cumpre agradecer a todos aqueles que têm contribuído para a consolidação da Wikipédia seja simplesmente por acessá-la, seja por alimentá-la com todo tipo de material ou pelos vivos comentários – são mais de 200 colaboradores. E fazer um especial agradecimento à Micropic – Túlio, Breno e Samuel - pela sensibilidade que demonstram em apoiar uma iniciativa dedicada à cultura de Cambuí.
+foi lançada no dia 15 de outubro de 2015. Até 30 de junho de 2017 tinha sido acessada  xxxx vezes por xxxx pessoas, que viram xxxx páginas, segundo o o Google Analytics:
+
+
+
+Já são 7 livros, 15 perfis, 17 artigos e reportagens, 414 apelidos em 302 páginas com endereço web sobre a cultura, costumes e a história de Cambuí, Minas Gerais, com o apoio da Academia Cambuiense de Letras, Artes e Ciências (ACLAC).
+
+Em 12 de junho de 2017, a Wikipédia ganhou um [chatbot](https://bot.api.ai/wikipediadecambui), que conversa e orienta os usuários:
+
+![](https://s20.postimg.org/pcivly28t/chatbotprimeira.jpg)
+
+
+
+
+
+
+
+
 
 
 
