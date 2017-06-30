@@ -9,6 +9,3 @@ Em 12 de junho de 2017, a Wikipédia ganhou um [chatbot](https://bot.api.ai/wiki
 
 ![](https://s20.postimg.org/pcivly28t/chatbotprimeira.jpg)
 
-
-
-![]<iframe width="350" height="430" src="https://console.api.ai/api-client/demo/embedded/wikipediadecambui"></iframe>
